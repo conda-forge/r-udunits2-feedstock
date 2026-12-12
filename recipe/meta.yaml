@@ -3,7 +3,7 @@
 
 package:
   name: r-udunits2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -15,7 +15,7 @@ source:
     - patches/0002-rename-shared-library-to-avoid-dll-clash.patch  # [win]
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
